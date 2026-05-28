@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Stratum — Live</title>
+<link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<header>
+  <h1>Stratum <span class="v">live</span></h1>
+  <p class="sub">
+    <span id="status" class="dot offline">●</span>
+    <span id="gen">gen 0</span> ·
+    <span id="rate">0.0 msg/s</span> ·
+    <span id="size">0 items</span>
+  </p>
+</header>
+
+<section class="ctrl">
+  <button id="b1k">+1 000</button>
+  <button id="b100k">+100 000</button>
+  <button id="b1m">+1 000 000</button>
+  <button id="bauto">auto ingest</button>
+  <span id="totalsent">sent: 0</span>
+</section>
+
+<section class="grid">
+  <div class="panel">
+    <h2>Top-K</h2>
+    <ol id="topk"></ol>
+  </div>
+  <div class="panel">
+    <h2>Live activity</h2>
+    <div id="ticker"></div>
+  </div>
+</section>
+
+<footer>
+  <code>curl -N http://127.0.0.1:8080/stream</code> ·
+  <code>curl http://127.0.0.1:8080/topk?format=ascii</code> ·
+  <code>curl http://127.0.0.1:8080/metrics</code>
+</footer>
+
+<script src="/static/dashboard.js"></script>
+</body>
+</html>

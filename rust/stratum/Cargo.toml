@@ -1,0 +1,15 @@
+[package]
+name = "stratum"
+version = "0.3.0"
+edition = "2021"
+description = "Rust bindings for the Stratum streaming analytics engine"
+license = "MIT"
+authors = ["Vico Bonfioli"]
+
+[lib]
+name = "stratum"
+crate-type = ["rlib"]
+
+[build-dependencies]
+# No build deps — we expect libstratum to be present at build time (set
+# STRATUM_LIB_DIR or rely on ../../code/build).
